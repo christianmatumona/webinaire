@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webinaire Gratuit : Transformez votre Service Client en Afrique | HimaniDesk</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2d3748;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 50px 40px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .logo {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .logo h1 {
+            color: #667eea;
+            font-size: 32px;
+            font-weight: 700;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #fef3c7;
+            color: #92400e;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        h2 {
+            font-size: 36px;
+            color: #1a202c;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .subtitle {
+            font-size: 20px;
+            color: #4a5568;
+            margin-bottom: 30px;
+        }
+        
+        .info-box {
+            background: #f7fafc;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 8px;
+        }
+        
+        .info-box p {
+            margin: 8px 0;
+            font-size: 16px;
+        }
+        
+        .info-box strong {
+            color: #667eea;
+        }
+        
+        .benefits {
+            margin: 30px 0;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 20px;
+        }
+        
+        .benefit-icon {
+            background: #667eea;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .benefit-text {
+            flex: 1;
+        }
+        
+        .benefit-text h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: #2d3748;
+        }
+        
+        .benefit-text p {
+            color: #718096;
+            font-size: 15px;
+        }
+        
+        .cta-section {
+            text-align: center;
+            margin: 40px 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            color: white;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 18px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            margin-top: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        
+        .urgency {
+            text-align: center;
+            color: #e53e3e;
+            font-weight: 600;
+            font-size: 15px;
+            margin-top: 15px;
+        }
+        
+        .social-proof {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: #edf2f7;
+            border-radius: 8px;
+        }
+        
+        .social-proof p {
+            color: #4a5568;
+            font-size: 15px;
+        }
+        
+        .host-section {
+            display: flex;
+            align-items: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: #f7fafc;
+            border-radius: 8px;
+        }
+        
+        .host-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: #667eea;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: bold;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        
+        .host-info h4 {
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: #2d3748;
+        }
+        
+        .host-info p {
+            color: #718096;
+            font-size: 14px;
+        }
+        
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            font-size: 14px;
+        }
+        
+        footer a {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 600px) {
+            .card {
+                padding: 30px 20px;
+            }
+            
+            h2 {
+                font-size: 28px;
+            }
+            
+            .subtitle {
+                font-size: 18px;
+            }
+            
+            .cta-button {
+                padding: 16px 40px;
+                font-size: 16px;
+            }
+            
+            .host-section {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .host-avatar {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="logo">
+                <h1>HimaniDesk</h1>
+            </div>
+            
+            <div style="text-align: center;">
+                <span class="badge">🎙️ WEBINAIRE GRATUIT</span>
+            </div>
+            
+            <h2 style="text-align: center;">Transformez votre Service Client en Afrique</h2>
+            
+            <p class="subtitle" style="text-align: center;">
+                Découvrez comment les meilleures entreprises africaines gèrent WhatsApp, emails et tickets en un seul endroit
+            </p>
+            
+            <div class="info-box">
+                <p><strong>📅 Date :</strong> Mardi 29 octobre 2025</p>
+                <p><strong>⏰ Heure :</strong> 17h00 GMT (18h WAT | 19h CAT)</p>
+                <p><strong>⏱️ Durée :</strong> 45 minutes</p>
+                <p><strong>💰 Prix :</strong> 100% Gratuit</p>
+            </div>
+            
+            <div class="benefits">
+                <h3 style="font-size: 22px; margin-bottom: 25px; color: #1a202c;">Ce que vous allez découvrir :</h3>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">1</div>
+                    <div class="benefit-text">
+                        <h3>Les 3 erreurs qui tuent votre expérience client</h3>
+                        <p>Et comment les corriger en moins de 7 jours</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">2</div>
+                    <div class="benefit-text">
+                        <h3>Comment centraliser tous vos canaux</h3>
+                        <p>WhatsApp, email, chat web, téléphone — une seule interface</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">3</div>
+                    <div class="benefit-text">
+                        <h3>Cas pratique : fintech de Lagos</h3>
+                        <p>Comment ils gèrent 500 conversations/jour avec 1 seul agent</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">4</div>
+                    <div class="benefit-text">
+                        <h3>Démo live d'une plateforme africaine</h3>
+                        <p>De la réception du message WhatsApp à la résolution en 2 minutes</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">🎁</div>
+                    <div class="benefit-text">
+                        <h3>Bonus exclusif participants</h3>
+                        <p>Template Excel gratuit pour calculer le ROI de votre support client</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cta-section">
+                <h3 style="font-size: 24px; margin-bottom: 10px;">Réservez votre place maintenant</h3>
+                <p style="font-size: 16px; opacity: 0.95;">Places limitées à 50 participants</p>
+                <a href="https://tally.so/r/mR712K" class="cta-button" onclick="alert('Remplacez ce lien par votre formulaire Google Forms / Tally.so / Typeform'); return false;">
+                    Je m'inscris gratuitement →
+                </a>
+                <p class="urgency">⚠️ Seulement 18 places restantes</p>
+            </div>
+            
+            <div class="social-proof">
+                <p><strong>Déjà 32 entreprises inscrites</strong> de 8 pays africains</p>
+            </div>
+            
+            <div class="host-section">
+                <div class="host-avatar">CM</div>
+                <div class="host-info">
+                    <h4>Votre formateur : [Christian]</h4>
+                    <p>Fondateur de HimaniDesk | Ex-Directeur des Opérations</p>
+                    <p style="margin-top: 8px;">Passionné par l'amélioration de l'expérience client depuis 10 ans.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px; padding-top: 30px; border-top: 1px solid #e2e8f0;">
+                <p style="color: #718096; font-size: 14px; margin-bottom: 15px;">
+                    Questions ? Écrivez-nous à <strong>contact@himanidesk.com</strong>
+                </p>
+                <p style="color: #a0aec0; font-size: 13px;">
+                    HimaniDesk - Plateforme de support client multicanal pour l'Afrique
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2025 HimaniDesk. Tous droits réservés.</p>
+        <p style="margin-top: 10px;">
+            <a href="https://www.himanidesk.com">www.himanidesk.com</a>
+        </p>
+    </footer>
+</body>
+</html>
